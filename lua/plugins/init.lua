@@ -40,4 +40,8 @@ return {
     },
     { "nvimtools/none-ls.nvim" },
     { "NMAC427/guess-indent.nvim" },
+    {
+        "folke/which-key.nvim",
+        lazy = false,
+    },
 }
