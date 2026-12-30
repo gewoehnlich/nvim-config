@@ -44,4 +44,7 @@ return {
         "folke/which-key.nvim",
         lazy = false,
     },
+    {
+        "nvim-pack/nvim-spectre",
+    },
 }
